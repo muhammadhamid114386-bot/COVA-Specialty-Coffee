@@ -1,0 +1,14 @@
+{
+  "name": "cova-specialty-coffee-concept",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An independent editorial website concept for COVA Specialty Coffee.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node --test scripts/content.test.mjs",
+    "preview": "node scripts/serve.mjs"
+  },
+  "engines": { "node": ">=22" }
+}
